@@ -1,0 +1,156 @@
+/* General body styling */
+body {
+    font-family: Georgia, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and logo styling */
+.header, .logo {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+/* Navigation menu styling */
+.menu-bar {
+    background-color: #444;
+    overflow: hidden;
+}
+
+.menu-bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-bar li {
+    float: left;
+}
+
+.menu-bar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.menu-bar li a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+/* Content section styling */
+.content {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Footer styling */
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Form styling */
+
+
+/* Form container styling */
+form {
+  background-color: #fff;
+  padding: 20px;
+  margin: 40px auto;
+  border: 1px solid #ccc;
+  box-shadow: 2px 2px 2px #eee;
+  max-width: 350px; 
+}
+
+/* Form input fields styling */
+input[type=text], input[type=email], input[type=tel], input[type=date], input[type=number], select, textarea {
+  width: calc(100% - 22px);
+  padding: 10px;
+  margin-bottom: 15px; 
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Form select dropdown styling */
+select {
+  width: calc(100% - 22px); /* Adjust width for consistent field size */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+/* Form submit button styling */
+input[type=submit] {
+  width: 100%;
+  background-color: #333; /* Darker background color for the button */
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #444; /* Slightly lighter color on hover */
+}
+
+
+@media screen and (max-width: 600px) {
+ 
+}
+
+
+
+
+input[type=text], input[type=email], textarea {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+
+/* Responsive design */
+@media screen and (max-width: 600px) {
+    .menu-bar li {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+}
+
+/* Custom rule to vertically center images directly under body */
+body > img {
+    display: block;
+    margin: auto;
+    max-width: 100%;
+    height: auto;
+}

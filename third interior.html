@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>third interior</title>
+    <link rel="stylesheet" href="css.css" />
+    // JavaScript function to validate the apply form
+    <script>
+        function validateApplyForm() {
+            // Get values from form fields
+            var Customer Name = document.getElementById('Customer Name').value;
+            var Check-in date = document.getElementById('Check-in date').value;
+            var Check-out date = document.getElementById('Check-out date').value;                        
+            var Number of people = document.getElementById('Number of people').value;
+            var contactNumber = document.getElementById('contactNumber').value;
+            var email = document.getElementById('email').value;
+            var comment = document.getElementById('comment').value;
+
+             // Check if any of the fields is empty
+            if (CustomerName.trim() === '' || Check-indate.trim() === '' || Check-outdate.trim() === '' || Numberofpeople.trim() === '' || contactNumber.trim() === '' || email.trim() === '' || comment.trim() === '') {
+                alert('Please fill in all fields');
+                return false; // Prevent form submission
+            }
+
+            
+
+            return true; // Allow form submission
+        }
+    </script>
+</head>
+<body>
+ <!-- Navigation menu -->
+    <div class="menu-bar">
+        <h1 class="logo">Four Seasons Hotel</h1>      
+         <ul>
+            <li><a href="HOME.html">Home</a></li>
+            <li><a href="firist interior.html">General Informations</a></li>
+            <li><a href="second interior.html">Hotel information</a></li>
+            <li><a href="third interior.html">Booking</a></li>
+            <li><a href="fourth interior.html">Contact_us</a></li>
+        </ul>
+    </div>
+      <!-- booking form  -->
+    <h1> BOOKING FORM</h1>
+    <p> blease fill out the form to book a room  </p>
+    
+    <p>To apply, please follow these steps:</p>
+    <ol>
+        <li>Complete the online application form.</li>
+        <li>Submit your transcripts.</li>
+        <li>make sure you fill in your data properly before submitting the form </li>
+    </ol>
+    
+    <p>Our admissions team will be happy to guide you through every step of the process head to contact us for help if needed. </p>
+    <p>We look forward to receiving your application and welcoming you to our community.</p>
+
+        <!-- Apply Form Section -->
+    <div class="Apply"> 
+      <form method="POST" action="phpt.php">
+		<label>Customer Name:</label>
+        <input type="text" name="name">
+        <br><br>
+        
+        <label>Check-in date:</label>
+        <input type="date" name="indate">
+        <br><br>
+
+        <label>Check-out date:</label>
+        <input type="date" name="outdate">
+        <br><br>
+
+        <label>Number of people:</label>
+        <input type="number" name="numberr">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="text" name="email">
+        <br><br>
+
+        <label>Contact Number:</label>
+        <input type="text" name="contact">
+        <br><br>
+
+        <label>Comment:</label>
+        <textarea name="comment" ></textarea>
+        <br><br>
+        <input type="submit" name="btn">
+        
+        </form>
+    </div>
+
+</body>
+</html>

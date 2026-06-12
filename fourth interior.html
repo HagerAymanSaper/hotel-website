@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fourth interior </title>
+    <link rel="stylesheet" href="css.css" />
+    <style>
+     /* Horizontal line style */
+        hr {
+            border: 1px solid #ddd;
+            margin: 20px 0;
+        }
+        </style>
+</head>
+<body>
+
+ <!-- Navigation menu -->
+    <div class="menu-bar">
+        <h1 class="logo">Four Seasons Hotel</h1>      
+         <ul>
+            <li><a href="HOME.html">Home</a></li>
+            <li><a href="firist interior.html">General Informations</a></li>
+            <li><a href="second interior.html">Hotel information</a></li>
+            <li><a href="third interior.html">Booking</a></li>
+            <li><a href="fourth interior.html">Contact_us</a></li>
+        </ul>
+    </div>
+     <!-- Contact Us  -->
+    <div class="Contact_us">
+        
+        <h1>Contact Information</h1>
+ <!-- Contact Information -->
+        <section>
+          
+    <p> contact details:</p>
+    <ul>
+        
+        
+        <li>Address: 20 No . 20 Al Hay Al 2, El Shorouk</li>
+        <li>P.O Box: 132 </li>
+    </ul>
+
+
+    
+ <!-- Map Section -->
+        <section>
+            <hr>
+            <h2>Map</h2>
+            <p><a href="https://maps.app.goo.gl/nNb2wbKgMa9SWRtw6 ">click to see google map location </a></p>
+
+           </section>
+        
+        <section>
+            <hr>
+            <!-- Key Persons Section -->
+            <h>Key Persons</h>
+              <p>Our Team :</p>
+            
+            <ul>
+                <li> Hager - owner - hagerayman382@gmail.com</li>    
+            </ul>
+        </section>
+        
+        <section>
+            <hr>
+            <!-- Send a Message Section -->
+            <h2>Send a Message</h2>
+             <form method="POST" action="phpf.php">
+        <label>Name:</label>
+        <input type="text" name="name">
+        <br><br>
+        <label>Email:</label>
+        <input type="text" name="email">
+        <br><br>
+        <label>Message:</label>
+        <textarea name="message" ></textarea>
+        <br><br>
+        <input type="submit" name="btn">
+        
+                
+               
+    </form>
+        </section>
+    </div>
+  <!-- JavaScript function to validate the contact form -->
+    <script>
+        function validateContactForm() {
+            var name = document.getElementById('fname').value;
+            var email = document.getElementById('email').value;
+            var message = document.getElementById('urmessage').value;
+
+              // Check if any of the fields is empty
+            if (name.trim() === '' || email.trim() === '' || message.trim() === '') {
+                alert('Please fill in all fields');
+                return false; // Prevent form submission
+            }
+
+            
+
+            return true; // Allow form submission
+        }
+    </script>
+
+</body>
+</html>
